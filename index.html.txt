@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L1teralmenteEuArthur</title>
+  <style>
+    body {
+      background-color: #0b0b0b;
+      color: #00ff99;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #00ff99;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    nav a {
+      text-decoration: none;
+      background-color: #00ff99;
+      color: #0b0b0b;
+      padding: 10px 15px;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background-color: #00cc77;
+    }
+    .search-box {
+      text-align: center;
+      margin: 20px;
+    }
+    .search-box input {
+      padding: 10px;
+      width: 250px;
+      border-radius: 5px;
+      border: none;
+      outline: none;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .card {
+      background-color: #121212;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,255,153,0.2);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #00ff99;
+    }
+    .card p {
+      color: #bfbfbf;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>L1teralmenteEuArthur</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Scripts</a>
+    <a href="executores.html">Executores</a>
+  </nav>
+
+  <div class="search-box">
+    <input type="text" placeholder="Pesquisar script...">
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>SCRIPT 1: BlaBlaBla</h3>
+      <p>Descrição do Script 1</p>
+    </div>
+    <div class="card">
+      <h3>SCRIPT 2: BlaBlaBla</h3>
+      <p>Descrição do Script 2</p>
+    </div>
+    <div class="card">
+      <h3>SCRIPT 3: Outro</h3>
+      <p>Descrição do Script 3</p>
+    </div>
+    <!-- para adicionar mais scripts, copie este bloco -->
+    <!--
+    <div class="card">
+      <h3>SCRIPT X: Nome</h3>
+      <p>Descrição do Script X</p>
+    </div>
+    -->
+  </div>
+</body>
+</html>
